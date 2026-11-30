@@ -1,0 +1,16 @@
+{
+  "challenge_module": "DenseHamDecompChallenge",
+  "solution_module": "DenseHamDecompSolution",
+  "theorem_names": [
+    "DenseHamDecomp.hamilton_decomposition_of_dense"
+  ],
+  "definition_names": [
+    "OverfullWork.DirectedRobustExpansion.HasSpanningCycle"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}
